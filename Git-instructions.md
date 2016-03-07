@@ -14,3 +14,11 @@ To commit code to the branch you are currently working on:
     git stash apply
     git push # Upload your changes to github.
 
+Merging your branch back into develop:
+
+    git fetch origin
+    git checkout develop
+    git pull
+    git checkout (your branch)
+    git merge develop
+
