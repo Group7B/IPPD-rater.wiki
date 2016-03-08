@@ -16,9 +16,8 @@ To commit code to the branch you are currently working on:
 
 Merging your branch back into develop:
 
-    git fetch origin
+    git fetch origin  # Retrieve updates before merging
     git checkout develop
-    git pull
+    git pull  # Make local develop equal to remote develop before merging
     git checkout (your branch)
-    git merge develop
-
+    git merge develop  # Merge the branch back into develop
